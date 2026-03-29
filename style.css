@@ -1,0 +1,58 @@
+:root {
+  --main-color: #37517e;
+}
+.hero {
+  background: var(--main-color);
+}
+.hero a {
+  color: white !important;
+}
+.dropdown-menu a {
+  color: black !important;
+}
+.animate-image {
+  animation: move 1s linear infinite alternate;
+}
+
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+.brands {
+  transition: all 0.4s;
+  filter: grayscale(100%);
+}
+.brands:hover {
+  scale: 1.2;
+  filter: grayscale(0);
+}
+.text-blue {
+  color: var(--main-color);
+}
+.gline {
+  width: 200px;
+  height: 2px;
+  background: var(--bs-gray-600);
+  margin: auto;
+  position: relative;
+}
+.bline {
+  width: 60%;
+  height: 3px;
+  background: var(--bs-info);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.s-card {
+  transition: all 0.4s;
+}
+.s-card:hover {
+  transform: translateY(-10px);
+}
